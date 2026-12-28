@@ -1,9 +1,9 @@
 {
-    "name": "Stremio TV",
-    "short_name": "Stremio TV",
-    "description": "Stremio, TV style",
-    "background_color": "#0b1020",
-    "theme_color": "#0b1020",
+    "name": "Indigo TV",
+    "short_name": "Indigo TV",
+    "description": "Indigo TV",
+    "background_color": "#03030a",
+    "theme_color": "#03030a",
     "orientation": "any",
     "display": "standalone",
     "display_override": [
